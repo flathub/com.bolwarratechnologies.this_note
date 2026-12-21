@@ -15,14 +15,16 @@
   <description>
     <p>
       Write freely knowing your notes never leave your device. No account required,
-      no internet connection, no data sent anywhere — ever.
+      no internet connection, no data sent anywhere â€” ever.
     </p>
     <ul>
       <li>Per-note password protection keeps sensitive notes locked</li>
       <li>Organize with nested folders, tags, and note-to-note links</li>
       <li>Mind-map your ideas visually with the built-in Synapse canvas</li>
       <li>Writing stats: word count, reading time, and tracked writing time</li>
-      <li>12 themes, rich text formatting, and a clean three-panel layout</li>
+      <li>Built-in calendar with scheduled tasks, note links, and a daily briefing</li>
+      <li>Spreadsheet-style Tables with calculations, sorting, filters, and import and export</li>
+      <li>Rich text formatting, a wide range of themes, and a customizable three-panel layout</li>
     </ul>
   </description>
 
@@ -30,24 +32,24 @@
 
   <screenshots>
     <screenshot type="default">
-      <caption>Three-panel layout with note tree, editor, and writing stats</caption>
-      <image>https://bolwarratechnologies.com/screenshots/1.png</image>
+      <caption>Notes and nested folders in a focused writing environment</caption>
+      <image type="source">https://github.com/Perszus/this-note-linux/releases/download/v2.4.0/this-note-2.4.0-01.png</image>
     </screenshot>
     <screenshot>
-      <caption>Nested folders, notes, and tags — organized your way</caption>
-      <image>https://bolwarratechnologies.com/screenshots/2.png</image>
+      <caption>Notes, checklists, Calendar, Synapse, Tables and MCP integration</caption>
+      <image type="source">https://github.com/Perszus/this-note-linux/releases/download/v2.4.0/this-note-2.4.0-02.png</image>
     </screenshot>
     <screenshot>
-      <caption>No account. No cloud. No compromise.</caption>
-      <image>https://bolwarratechnologies.com/screenshots/3.png</image>
+      <caption>Local encryption and independent passwords for the app and individual notes</caption>
+      <image type="source">https://github.com/Perszus/this-note-linux/releases/download/v2.4.0/this-note-2.4.0-03.png</image>
     </screenshot>
     <screenshot>
-      <caption>Notes, to-dos, and mind maps in one place</caption>
-      <image>https://bolwarratechnologies.com/screenshots/4.png</image>
+      <caption>Hand-designed themes and customizable Mods</caption>
+      <image type="source">https://github.com/Perszus/this-note-linux/releases/download/v2.4.0/this-note-2.4.0-04.png</image>
     </screenshot>
     <screenshot>
-      <caption>Clean, focused writing environment</caption>
-      <image>https://bolwarratechnologies.com/screenshots/5.png</image>
+      <caption>A focused note editor with the Purple Night theme</caption>
+      <image type="source">https://github.com/Perszus/this-note-linux/releases/download/v2.4.0/this-note-2.4.0-05.png</image>
     </screenshot>
   </screenshots>
 
@@ -59,6 +61,57 @@
   <url type="homepage">https://bolwarratechnologies.com</url>
 
   <releases>
+    <release version="2.4.0" date="2026-12-21">
+      <description>
+        <p>Introducing Tables: give numbers a home, right alongside your notes, checklists and Synapse maps.</p>
+        <ul>
+          <li>Create spreadsheet-style pages for budgets, inventories, planning and more, with editable cells, formulas and live calculations</li>
+          <li>Sort, filter and format data, set cell rules, and reference other Tables</li>
+          <li>Import CSV, TSV and Excel workbooks and export Table data in supported formats</li>
+          <li>Use compatible MCP-connected AI tools with Tables when you choose to allow access</li>
+          <li>Tables use local encrypted storage and support individual page passwords</li>
+          <li>Refinements to the editor, note tree, onboarding and MCP connection experience</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.3.0" date="2026-12-05">
+      <description>
+        <p>Meet Nefe R, an ivory theme with a softly moving rose accent.</p>
+      </description>
+    </release>
+    <release version="2.1.0" date="2026-11-20">
+      <description>
+        <p>Full MCP integration: manage your notes securely with your favorite AI.</p>
+        <ul>
+          <li>Six new themes: Cruxa, Ice Pick, Arabica, Fume, Coral and Tablet</li>
+          <li>MCP Connection: let an AI app on this computer read your notes, and if you allow it, organize them; off until you turn it on, with every AI change undoable and automatic backups</li>
+          <li>More reliable startup and saving</li>
+          <li>Copy, paste and new notes work reliably; the view follows the cursor as you move through a note</li>
+          <li>Touchpad scrolling works and the scroll bar can be dragged</li>
+          <li>Tables: move between cells with the arrow keys and delete a selected table</li>
+          <li>To-do items can be deleted from their menu, and checklist lines reordered with Alt+Up and Alt+Down</li>
+          <li>Duplicate works in any folder, items stay where you place them, and nested folders delete properly</li>
+          <li>Export now includes folders, the archive and locked notes (still locked)</li>
+          <li>A new calendar task can repeat from the day it is created</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.0.0" date="2026-07-02">
+      <description>
+        <p>Calendar, Synapse improvements, and more â€” This Note 2.0.</p>
+        <ul>
+          <li>Calendar: a full calendar built in â€” create and manage tasks with titles, notes, time scheduling, colour coding and repeat schedules, and attach your notes to any date</li>
+          <li>Daily Briefing: on your first launch each day, see everything you have scheduled â€” click a task to jump right to it</li>
+          <li>Synapse: group ideas with frames, colour node borders and connections, and select multiple nodes to restyle them together</li>
+          <li>Auto-lock: keep the app unlocked, lock it when minimized, or lock it after a period of inactivity</li>
+          <li>Increased security for your notes</li>
+          <li>New notes are ready to type into right away</li>
+          <li>Side panels and the calendar always stay properly sized as you resize the window</li>
+          <li>Added a close button to the lock screen so the app can be exited without unlocking it</li>
+          <li>More reliable startup and background saving</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.2.0" date="2026-05-08">
       <description>
         <p>Synapse polish, multi-select, bug fixes, and a proper About page.</p>
@@ -68,7 +121,7 @@
           <li>Synapse: modern L-shaped corner handles instead of square dots; new color palette</li>
           <li>Pan the canvas with middle mouse or two-finger trackpad; right-click empty space to add a node</li>
           <li>Color &amp; font pickers now apply live with no Apply button, plus a Reset-to-default option</li>
-          <li>Emoji picker opens with a focused search field — start typing to filter instantly</li>
+          <li>Emoji picker opens with a focused search field â€” start typing to filter instantly</li>
           <li>To-do list: per-item notes, drag to reorder, delete down to the last item</li>
           <li>Trackpad scrolling now works in the note tree and editor (fixes Lenovo X1 Carbon report)</li>
           <li>Drag-and-drop now lands at the correct position, including the top of subfolders</li>
@@ -80,7 +133,7 @@
     </release>
     <release version="1.1.0" date="2026-04-23">
       <description>
-        <p>Premium Themes — introducing animated themes.</p>
+        <p>Premium Themes â€” introducing animated themes.</p>
         <ul>
           <li>New Ocean theme: drifting wave-like color blobs across the chrome</li>
           <li>Premium Themes section in Appearance settings</li>
