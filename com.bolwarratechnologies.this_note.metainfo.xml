@@ -15,7 +15,7 @@
   <description>
     <p>
       Write freely knowing your notes never leave your device. No account required,
-      no internet connection, no data sent anywhere â€” ever.
+      no internet connection, no data sent anywhere — ever.
     </p>
     <ul>
       <li>Per-note password protection keeps sensitive notes locked</li>
@@ -98,10 +98,10 @@
     </release>
     <release version="2.0.0" date="2026-07-02">
       <description>
-        <p>Calendar, Synapse improvements, and more â€” This Note 2.0.</p>
+        <p>Calendar, Synapse improvements, and more — This Note 2.0.</p>
         <ul>
-          <li>Calendar: a full calendar built in â€” create and manage tasks with titles, notes, time scheduling, colour coding and repeat schedules, and attach your notes to any date</li>
-          <li>Daily Briefing: on your first launch each day, see everything you have scheduled â€” click a task to jump right to it</li>
+          <li>Calendar: a full calendar built in — create and manage tasks with titles, notes, time scheduling, colour coding and repeat schedules, and attach your notes to any date</li>
+          <li>Daily Briefing: on your first launch each day, see everything you have scheduled — click a task to jump right to it</li>
           <li>Synapse: group ideas with frames, colour node borders and connections, and select multiple nodes to restyle them together</li>
           <li>Auto-lock: keep the app unlocked, lock it when minimized, or lock it after a period of inactivity</li>
           <li>Increased security for your notes</li>
@@ -121,7 +121,7 @@
           <li>Synapse: modern L-shaped corner handles instead of square dots; new color palette</li>
           <li>Pan the canvas with middle mouse or two-finger trackpad; right-click empty space to add a node</li>
           <li>Color &amp; font pickers now apply live with no Apply button, plus a Reset-to-default option</li>
-          <li>Emoji picker opens with a focused search field â€” start typing to filter instantly</li>
+          <li>Emoji picker opens with a focused search field — start typing to filter instantly</li>
           <li>To-do list: per-item notes, drag to reorder, delete down to the last item</li>
           <li>Trackpad scrolling now works in the note tree and editor (fixes Lenovo X1 Carbon report)</li>
           <li>Drag-and-drop now lands at the correct position, including the top of subfolders</li>
@@ -133,7 +133,7 @@
     </release>
     <release version="1.1.0" date="2026-04-23">
       <description>
-        <p>Premium Themes â€” introducing animated themes.</p>
+        <p>Premium Themes — introducing animated themes.</p>
         <ul>
           <li>New Ocean theme: drifting wave-like color blobs across the chrome</li>
           <li>Premium Themes section in Appearance settings</li>
